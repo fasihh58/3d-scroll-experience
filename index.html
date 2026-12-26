@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DIMENSIONS — 3D Scrolling Experience</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 3D Canvas Layer -->
+  <canvas id="bg-canvas" class="bg-canvas"></canvas>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="logo">DIMENSIONS</div>
+    <div class="nav-links">
+      <a href="#section-0" class="nav-link active">Intro</a>
+      <a href="#section-1" class="nav-link">The Void</a>
+      <a href="#section-2" class="nav-link">Flux</a>
+      <a href="#section-3" class="nav-link">Nexus</a>
+      <a href="#section-4" class="nav-link">Contact</a>
+    </div>
+    <div class="scroll-indicator">
+      <span class="scroll-text">Scroll to travel</span>
+      <div class="scroll-dot"></div>
+    </div>
+  </nav>
+
+  <!-- Scrollable HTML Content Overlay -->
+  <main class="content">
+    <section class="content-section" id="section-0">
+      <div class="section-inner">
+        <h1 class="section-title">Enter the <span class="gradient-text">Third Dimension</span></h1>
+        <p class="section-subtitle">
+          A WebGL journey driven by your scroll. Move through space, time, and geometry.
+        </p>
+        <div class="section-meta">Section 0 — Origin</div>
+      </div>
+    </section>
+
+    <section class="content-section" id="section-1">
+      <div class="section-inner">
+        <span class="section-tag">Chapter 1</span>
+        <h2 class="section-title">The Void</h2>
+        <p class="section-body">
+          Floating geometries emerge from darkness. Each object exists at a fixed depth in Z-space,
+          waiting for your scroll to bring the camera closer. Lighting shifts as you descend.
+        </p>
+        <div class="feature-grid">
+          <div class="feature-card">
+            <h3>WebGL Rendering</h3>
+            <p>Hardware-accelerated 3D graphics in the browser.</p>
+          </div>
+          <div class="feature-card">
+            <h3>Scroll-Linked Camera</h3>
+            <p>Your scroll wheel pilots the camera through the scene.</p>
+          </div>
+          <div class="feature-card">
+            <h3>Real-Time Lighting</h3>
+            <p>Dynamic point lights illuminate the geometry as you pass.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="section-2">
+      <div class="section-inner">
+        <span class="section-tag">Chapter 2</span>
+        <h2 class="section-title">Flux</h2>
+        <p class="section-body">
+          Particle fields stream past you while complex torus knots rotate in the distance.
+          The scene reacts continuously — no frames are pre-rendered.
+        </p>
+        <div class="stats">
+          <div class="stat">
+            <div class="stat-number">60</div>
+            <div class="stat-label">FPS Target</div>
+          </div>
+          <div class="stat">
+            <div class="stat-number">20+</div>
+            <div class="stat-label">3D Objects</div>
+          </div>
+          <div class="stat">
+            <div class="stat-number">1500</div>
+            <div class="stat-label">Particles</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="section-3">
+      <div class="section-inner">
+        <span class="section-tag">Chapter 3</span>
+        <h2 class="section-title">Nexus</h2>
+        <p class="section-body">
+          All paths converge here. The geometry tightens, the lights intensify, and the
+          tunnel collapses into a single focal point before expanding outward again.
+        </p>
+        <div class="cta-container">
+          <a href="#section-4" class="btn btn-primary">Continue to Contact</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="section-4">
+      <div class="section-inner">
+        <span class="section-tag">Final Chapter</span>
+        <h2 class="section-title">Make Contact</h2>
+        <p class="section-body">
+          The journey ends where the conversation begins. Reach out to start your own
+          interactive 3D project.
+        </p>
+        <div class="contact-links">
+          <a href="mailto:hello@example.com" class="btn btn-outline">hello@example.com</a>
+          <a href="#" class="btn btn-outline">GitHub</a>
+          <a href="#" class="btn btn-outline">LinkedIn</a>
+        </div>
+        <div class="footer-note">
+          Built with Three.js &bull; HTML5 &bull; CSS3 &bull; Vanilla JavaScript
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Import Map for Three.js -->
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
